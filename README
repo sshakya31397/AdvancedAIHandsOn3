@@ -37,8 +37,6 @@ It demonstrates how to train a conversational AI using predefined corpora and cu
 
 1. **Clone the repository**:
 
-   ```bash
-   git clone https://github.com/YOUR-USERNAME/django-chatterbot-terminal.git
    cd django-chatterbot-terminal
    ```
 
