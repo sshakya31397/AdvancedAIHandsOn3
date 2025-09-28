@@ -1,0 +1,18 @@
+{
+  "name": "django-chatterbot-terminal",
+  "version": "1.0.0",
+  "description": "A Django + ChatterBot terminal client for chatting with a trained bot.",
+  "entrypoints": {
+    "train": "python manage.py train_bot",
+    "chat": "python manage.py chatbot"
+  },
+  "dependencies": [
+    "Django>=4.2",
+    "chatterbot",
+    "chatterbot-corpus",
+    "spacy",
+    "pyyaml"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}

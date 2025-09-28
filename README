@@ -1,0 +1,82 @@
+# Django ChatterBot Terminal Client
+
+This project is a simple terminal-based chatbot built using **Django** and **ChatterBot**.  
+It demonstrates how to train a conversational AI using predefined corpora and custom Q&A pairs.
+
+---
+
+## Features
+
+- Train a ChatterBot model with:
+  - Built-in English corpora (greetings, conversations)
+  - Custom question/answer pairs
+- Run a chatbot from the terminal using Django management commands
+- Example input/output:
+  ```
+  user: Good morning! How are you doing?
+  bot: I am doing very well, thank you for asking.
+  user: You're welcome.
+  bot: Do you like hats?
+  ```
+
+---
+
+## Requirements
+
+- Python 3.10+ (recommended)
+- Virtual environment
+- Django
+- ChatterBot
+- chatterbot-corpus
+- spaCy + `en_core_web_sm` model
+- PyYAML
+
+---
+
+## Installation & Setup
+
+1. **Clone the repository**:
+
+   ```bash
+   git clone https://github.com/YOUR-USERNAME/django-chatterbot-terminal.git
+   cd django-chatterbot-terminal
+   ```
+
+2. **Create and activate virtual environment**:
+
+   ```bash
+   python -m venv .venv
+   source .venv/bin/activate   # Linux/Mac
+   .venv\Scripts\activate      # Windows PowerShell
+   ```
+
+3. **Install dependencies**:
+
+   ```bash
+   pip install -r requirements.txt
+   python -m spacy download en_core_web_sm
+   ```
+
+4. **Apply migrations**:
+
+   ```bash
+   python manage.py migrate
+   ```
+
+5. **Train the bot**:
+
+   ```bash
+   python manage.py train_bot
+   ```
+
+6. **Run the chatbot**:
+   ```bash
+   python manage.py chatbot
+   ```
+
+---
+
+## Deliverables
+
+- Python source code (`train_bot.py`, `chatbot.py`, Django project)
+- `manifest.json`
